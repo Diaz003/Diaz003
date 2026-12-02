@@ -24,8 +24,6 @@
 
 ## ⚡ Nivel de poder
 
-## ⚡ Nivel de poder
-
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=Diaz003&show_icons=true&hide_rank=true&hide=issues,contribs&locale=es&line_height=30&card_width=400&border_radius=10&hide_border=true&bg_color=0b0420&title_color=ff8fd0&icon_color=ff5fa2&text_color=e8d9ff" height="150" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Diaz003&layout=compact&hide=html,css&langs_count=6&locale=es&card_width=400&border_radius=10&hide_border=true&bg_color=0b0420&title_color=ff8fd0&text_color=e8d9ff" height="150" />
