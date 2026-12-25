@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://github.com/Diaz003?tab=repositories">
-    <img src="./proyectos.svg?v=2" width="100%" alt="Proyectos de Zaid" />
+    <img src="./proyectos.svg?v=3" width="100%" alt="Proyectos de Zaid" />
   </a>
 </p>
 
