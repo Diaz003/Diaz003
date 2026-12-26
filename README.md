@@ -1,44 +1,55 @@
-<p align="center">
-  <img src="./banner-pixel.svg?v=4" width="100%" alt="Zaid banner" />
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Diaz003/Diaz003/main/img/portada-movil.svg">
+  <img src="img/portada.svg" width="100%" alt="ZAID · Developer · Otaku">
+</picture>
 
 ## 🌸 Sobre mí
 
-<p align="center">
-  <img src="./sobre-mi.svg?v=3" width="100%" alt="Hola, soy Zaid" />
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Diaz003/Diaz003/main/img/sobre-mi-movil.svg">
+  <img src="img/sobre-mi.svg" width="100%" alt="Hola, soy Zaid. Estudio Desarrollo de Apps. Juegos, apps y ciberseguridad. Java, Kotlin, Python y Godot. Anime, gym y fútbol. Convierto ideas en apps reales.">
+</picture>
 
 ## ⚔️ Arsenal
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,kotlin,python,androidstudio,godot,git,github,linux,mysql,html,css,js,vscode&perline=13&theme=dark" />
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Diaz003/Diaz003/main/img/arsenal-movil.svg">
+  <img src="img/arsenal.svg" width="100%" alt="Java, Kotlin, Python, Android Studio, Godot, Git, GitHub, Linux, MySQL, HTML, CSS, JavaScript y VS Code">
+</picture>
 
 ## 🏮 Proyectos
 
 <p align="center">
-  <a href="https://github.com/Diaz003?tab=repositories">
-    <img src="./proyectos.svg?v=3" width="100%" alt="Proyectos de Zaid" />
-  </a>
+  <a href="https://github.com/Diaz003/WildCard"><img src="img/wildcard.svg" width="420" alt="WildCard: juego de cartas, póker y demonios. Python"></a>
+  <a href="https://github.com/Diaz003/Debug-Arena"><img src="img/debugarena.svg" width="420" alt="Debug-Arena: juego de cazar bugs a tiros. Godot"></a>
+  <a href="https://github.com/Diaz003/DefendRush"><img src="img/defendrush.svg" width="420" alt="DefendRush: juego para aprender a defender tu PC. Godot"></a>
+  <a href="https://github.com/Diaz003/netspectre"><img src="img/netspectre.svg" width="420" alt="netspectre: vigila tu propia red desde la terminal. Python"></a>
+  <a href="https://github.com/Diaz003/AnotacionesGYM"><img src="img/anotacionesgym.svg" width="420" alt="AnotacionesGYM: mi libreta del gym en el móvil. JavaScript"></a>
+  <a href="https://github.com/Diaz003/NeonPlayer"><img src="img/neonplayer.svg" width="420" alt="NeonPlayer: los vídeos de tu móvil. Kotlin"></a>
 </p>
 
 ## ⚡ Nivel de poder
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Diaz003&show_icons=true&hide_rank=true&hide=issues,contribs&locale=es&line_height=30&card_width=400&border_radius=10&hide_border=true&bg_color=0b0420&title_color=ff8fd0&icon_color=ff5fa2&text_color=e8d9ff" height="150" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Diaz003&layout=compact&hide=html,css&langs_count=6&locale=es&card_width=400&border_radius=10&hide_border=true&bg_color=0b0420&title_color=ff8fd0&text_color=e8d9ff" height="150" />
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Diaz003/Diaz003/output/poder-movil.svg">
+  <img src="https://raw.githubusercontent.com/Diaz003/Diaz003/output/poder.svg" width="100%" alt="Aportaciones del último año, mes a mes, y los lenguajes que más uso">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Diaz003/Diaz003/output/serpiente-claro.svg">
+  <img src="https://raw.githubusercontent.com/Diaz003/Diaz003/output/serpiente.svg" width="100%" alt="Una serpiente que se come mis aportaciones">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Diaz003/Diaz003/main/img/cartel-movil.svg">
+  <img src="img/cartel.svg" width="100%" alt="Convirtiendo café en código. Construyendo apps de verdad. Modo otaku: ON">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Diaz003/Diaz003/main/img/gracias-movil.svg">
+  <img src="img/gracias.svg" width="100%" alt="Gracias por pasarte">
+</picture>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Diaz003/Diaz003/output/serpiente.svg" width="100%" alt="Serpiente de contribuciones" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=FF8FD0&center=true&vCenter=true&width=520&height=36&lines=Convirtiendo+caf%C3%A9+en+c%C3%B3digo+%E2%98%95;Construyendo+apps+de+verdad+%F0%9F%9A%80;Modo+otaku%3A+ON+%F0%9F%8D%A5" alt="typing" /><br>
-  <img src="https://komarev.com/ghpvc/?username=Diaz003&label=VISITAS&color=ff5fa2&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ESTADO-PROGRAMANDO-ff5fa2?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="./footer-pixel.svg?v=1" width="100%" alt="Gracias por pasarte" />
+  <img src="https://komarev.com/ghpvc/?username=Diaz003&label=visitas&color=7a1e6e&style=flat-square" alt="Contador de visitas">
 </p>
