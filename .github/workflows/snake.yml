@@ -26,6 +26,9 @@ jobs:
             dist/serpiente.svg?palette=github-dark&color_snake=#ff5fa2&color_dots=#161b22,#3d1a6e,#7a1e6e,#c2185b,#ff8fd0
             dist/serpiente-claro.svg?palette=github-light&color_snake=#7a1e6e&color_dots=#ebedf0,#ffc8e6,#ff8fd0,#e0468f,#a3287a
 
+      - name: Redondear la serpiente y las casillas
+        run: sed -i -E 's/ rx="2" ry="2"/ rx="6" ry="6"/g; s/(<rect class="s [^>]*) rx="[0-9.]+" ry="[0-9.]+"/\1 rx="9" ry="9"/g' dist/serpiente.svg dist/serpiente-claro.svg
+
       - name: Dibujar el nivel de poder con los números de hoy
         run: python3 .github/perfil/poder.py "$GITHUB_REPOSITORY_OWNER" dist
         env:

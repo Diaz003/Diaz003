@@ -41,8 +41,8 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Diaz003/Diaz003/main/img/cartel-movil.svg">
-  <img src="img/cartel.svg" width="100%" alt="Convirtiendo café en código. Construyendo apps de verdad. Modo otaku: ON">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Diaz003/Diaz003/main/img/frases-movil.svg">
+  <img src="img/frases.svg" width="100%" alt="Convirtiendo café en código. Construyendo apps de verdad. Modo otaku: ON">
 </picture>
 
 <picture>
@@ -51,5 +51,5 @@
 </picture>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Diaz003&label=visitas&color=7a1e6e&style=flat-square" alt="Contador de visitas">
+  <img src="https://komarev.com/ghpvc/?username=Diaz003&label=visitas&color=c42a86&style=flat-square" alt="Contador de visitas">
 </p>
