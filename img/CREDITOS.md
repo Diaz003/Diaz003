@@ -1,1 +1,1 @@
-Los iconos del arsenal son de [skill-icons](https://github.com/tandpfun/skill-icons) (licencia MIT), pasados a píxel. La letra es [Jersey 10](https://fonts.google.com/specimen/Jersey+10) (licencia OFL).
+Los iconos del arsenal son de [skill-icons](https://github.com/tandpfun/skill-icons) (licencia MIT). Las letras son [Barlow](https://fonts.google.com/specimen/Barlow) y [Dela Gothic One](https://fonts.google.com/specimen/Dela+Gothic+One) (licencia OFL).
