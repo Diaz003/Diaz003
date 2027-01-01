@@ -23,7 +23,7 @@
   <a href="https://github.com/Diaz003/WildCard"><img src="img/wildcard.svg" width="420" alt="WildCard: juego de cartas con manos de póker. Python"></a>
   <a href="https://github.com/Diaz003/Debug-Arena"><img src="img/debugarena.svg" width="420" alt="Debug Arena: juego de acción en 2D. Godot"></a>
   <a href="https://github.com/Diaz003/DefendRush"><img src="img/defendrush.svg" width="420" alt="DefendRush: juego educativo de ciberseguridad. Godot"></a>
-  <a href="https://github.com/Diaz003/netspectre"><img src="img/netspectre.svg" width="420" alt="NetSpectre: analizador de red local para terminal. Python"></a>
+  <a href="https://github.com/Diaz003/netspectre"><img src="img/netspectre.svg" width="420" alt="NetSpectre: mira qué aparatos hay en tu red y qué tienen abierto. Python"></a>
   <a href="https://github.com/Diaz003/AnotacionesGYM"><img src="img/anotacionesgym.svg" width="420" alt="Anotaciones GYM: app web para registrar entrenamientos. JavaScript"></a>
   <a href="https://github.com/Diaz003/NeonPlayer"><img src="img/neonplayer.svg" width="420" alt="NeonPlayer: reproductor de vídeo para Android. Kotlin"></a>
 </p>
